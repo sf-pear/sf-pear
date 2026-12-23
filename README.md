@@ -1,5 +1,7 @@
 ### Hi there 👋
 
+I am currently building a [tiny dev house](https://tinydevhouse.com), if anything peeks you interestet and you would like to colaborate, [reach out](mailto:sabrina@tinydevhouse.com)! 
+
 <!--
 **sf-pear/sf-pear** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
